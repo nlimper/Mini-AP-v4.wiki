@@ -6,7 +6,8 @@ For tips, documentation, and contributions to the software, go to the [OpenEpape
 ## Build instructions
 
 - [[Building the Mini AP v4]]
-- [[Building the Flasher cable]]
+- [[Building the Flasher cable]] (version February 2024)
+- [[Building the Flasher cable 2]] (version May 2024)
 - [[Building the Basic flasher]]
 
 ## Usage
